@@ -1,11 +1,14 @@
 'use client'
 
 import dynamic from 'next/dynamic';
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
+import type { MapComponentProps } from '../components/map/MapComponent';
 
 export default function Home() {
+  const [searchText, setSearchText] = useState('');
+
   // useMemo ensures the component is defined only once
-  const Map = useMemo(() => dynamic(
+  const Map = useMemo(() => dynamic<MapComponentProps>(
     () => import('../components/map/MapComponent'),
     { 
       loading: () => <p>A map is loading</p>,
@@ -21,7 +24,7 @@ export default function Home() {
       </div>
       
       <div style={{ flex: 1, position: 'relative' }}>
-        <Map />
+        <Map searchText={searchText} setSearchText={setSearchText} />
       </div>
     </main>
   );
