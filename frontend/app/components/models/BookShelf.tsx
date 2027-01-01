@@ -81,4 +81,4 @@ export function Model(props: JSX.IntrinsicElements['group']) {
   )
 }
 
-useGLTF.preload('/BookShelf.glb')
+useGLTF.preload('/models/BookShelf.glb')
