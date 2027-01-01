@@ -5,9 +5,14 @@ python-dotenv==1.2.2
 requests==2.33.1
 beautifulsoup4==4.14.3
 neo4j==6.1.0
-langchain-core==1.2.30
+langchain-core==1.9.6
 langchain-groq==1.1.2
-langgraph==1.1.6
+langgraph==1.2.25
 pinecone==7.3.0
 huggingface_hub==1.10.2
 numpy==2.4.4
+
+# Not imported directly: oldest releases with the security fixes.
+langgraph-sdk>=0.4.16
+anyio>=4.14.2
+certifi>=2026.10.18
