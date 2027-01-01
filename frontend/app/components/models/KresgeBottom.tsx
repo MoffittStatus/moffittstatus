@@ -302,4 +302,4 @@ export function Model({ opacity = 1, transparent = false, ...props }: ModelProps
   )
 }
 
-useGLTF.preload('/KresgeBottom.glb')
+useGLTF.preload('/models/KresgeBottom.glb')

@@ -34,7 +34,7 @@ type GLTFResult = GLTF & {
 }
 
 export function Model(props: JSX.IntrinsicElements['group']) {
-  const { nodes, materials } = useGLTF('/models/bear.glb') as GLTFResult
+  const { nodes, materials } = useGLTF('/models/Bear.glb') as GLTFResult
   return (
     <group {...props} dispose={null}>
       <mesh geometry={nodes.Cube001.geometry} material={materials.Material} position={[0.305, 2.552, -0.665]} rotation={[-0.585, -0.197, -0.281]} scale={[0.137, 0.253, 0.276]} />
@@ -56,4 +56,4 @@ export function Model(props: JSX.IntrinsicElements['group']) {
   )
 }
 
-useGLTF.preload('/bear.glb')
+useGLTF.preload('/models/Bear.glb')
