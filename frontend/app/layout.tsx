@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Navbar } from "./components/navbar";
 import { Toaster } from "@/components/ui/sonner"
-import { Inter } from '@next/font/google'
+import { Inter } from 'next/font/google'
 import PageVisitTracker from "@/components/analytics/pageVisitTracker";
 
 const inter = Inter({ subsets: ['latin'] })

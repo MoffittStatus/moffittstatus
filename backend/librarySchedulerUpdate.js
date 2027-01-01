@@ -9,8 +9,9 @@ if (!global.DOMException) {
   global.DOMException = DOMException;
   }
 const undici = require('undici');
-global.ReadableStream = undici.ReadableStream;
-global.Blob = undici.Blob;
+// undici does not export these two, and undici 6 needs the global ReadableStream, so use Node's own.
+global.ReadableStream = global.ReadableStream || require('stream/web').ReadableStream;
+global.Blob = global.Blob || require('buffer').Blob;
 global.File = undici.File || class File extends undici.Blob {
   constructor(chunks, name, opts) {
     super(chunks, opts);
